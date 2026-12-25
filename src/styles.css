@@ -142,3 +142,10 @@ body{min-width:0;overflow:hidden}
 .theme-dark .analytics-kpis>div,.theme-dark .analytics-panel,.theme-dark .level-ring:before,.theme-dark .achievement-card{background:#352b3b;color:#f8e8ef}.theme-dark .analytics-kpis strong,.theme-dark .analytics-panel h3,.theme-dark .achievement-copy b{color:#f8e8ef}.theme-dark .weekly-track,.theme-dark .level-progress{background:#554154}
 @media(max-width:900px){.analytics-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.analytics-grid{grid-template-columns:1fr}.achievement-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.achievement-grid{grid-template-columns:1fr}.achievement-card{min-height:120px}.analytics-page{padding:14px}.weekly-chart{gap:5px}}
+
+.timer-widget{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:0}
+.timer-widget .widget-title{min-height:32px;line-height:1.3;white-space:normal}
+.timer-widget .timer-display{display:block;line-height:1.08;min-height:1.15em;margin:2px auto 6px;white-space:nowrap;letter-spacing:.015em}
+.timer-widget .subject-input{display:block;box-sizing:border-box;min-width:0}
+.timer-widget .timer-controls{flex:0 0 auto;margin:8px 0}
+.level-track i{display:block;height:100%;max-width:100%;border-radius:20px;background:linear-gradient(90deg,#f48fb1,#b64f82)}
