@@ -75,7 +75,7 @@ body{overflow:hidden}
  .rotate-hint section{width:min(340px,90vw);background:#fff9fa;border:1px solid #edbfd1;border-radius:26px;padding:30px 24px;box-shadow:0 16px 40px #9d527733}
  .rotate-hint strong{font-size:25px;display:block;margin-bottom:12px}
  .rotate-hint span{font-size:15px;line-height:2}
- .app-shell{visibility:hidden}
+ 
 }
 
 
@@ -119,3 +119,15 @@ body{min-width:0;overflow:hidden}
 @media (orientation:landscape) and (max-height:560px){
  .topbar{height:58px;flex-basis:58px}.app-layout{padding:6px 9px}.page-heading{height:40px;min-height:40px}.home-layout{height:calc(100% - 46px);grid-template-rows:minmax(0,1fr) 34px 105px;gap:6px}.scene-wrap{min-height:0}.room-cta button{min-height:31px}.friend-strip,.timer-widget,.shop-widget{padding:6px}.timer-display{font-size:30px}
 }
+
+/* Hotfix: portrait landscape-rotation must never inherit the old hidden state. */
+@media (orientation:portrait){.app-shell{visibility:visible!important;opacity:1!important;display:flex!important}.rotate-hint{display:none!important}}
+/* Persistent night theme */
+.app-shell.theme-dark{--cream:#292536;--deep:#f8dce8;--line:#59485b;--muted:#d0afc0;--shadow:0 12px 30px #08060d55;background:radial-gradient(ellipse at 48% 12%,#40344c 0,#292536 58%,#1e1b29 100%);color:#fff0f5}
+.theme-dark .topbar,.theme-dark .sidebar,.theme-dark .room-card,.theme-dark .widget,.theme-dark .content-card,.theme-dark .friend-strip{background:#302a3bF2!important;border-color:#59485b!important;color:#fff0f5}
+.theme-dark .nav-item,.theme-dark .page-heading h1,.theme-dark .section-title>b,.theme-dark .widget-title,.theme-dark .content-card h2,.theme-dark .drawer-head h2,.theme-dark .person-info b,.theme-dark .settings-form label,.theme-dark .settings-form p{color:#f8dce8}
+.theme-dark .nav-item.selected,.theme-dark .nav-item:hover{background:linear-gradient(100deg,#75415f,#9c5279);color:#fff}
+.theme-dark .stat-pill,.theme-dark .profile-chip,.theme-dark .round-icon,.theme-dark .secondary-button,.theme-dark .subject-input,.theme-dark .choice,.theme-dark .quick-items button,.theme-dark .catalog-item{background:#3b3348!important;color:#fff0f5!important;border-color:#69536a!important}
+.theme-dark .timer-widget{background:linear-gradient(150deg,#403448,#332b40)!important}.theme-dark .timer-display,.theme-dark .group-timer strong{color:#ffd7e7}
+.theme-dark .custom-drawer{background:#292536!important;color:#fff0f5}.theme-dark .tabs button{background:#3b3348;color:#f8dce8;border-color:#69536a}.theme-dark .tabs button.active{background:#d86b9c;color:white}.theme-dark .chat-log,.theme-dark .shared-notes{background:#211e2b;color:#fff0f5;border-color:#59485b}
+.setting-options{display:grid;grid-template-columns:1fr 1fr;gap:8px}.setting-options button{min-height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#783653;display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800}.setting-options button.active{background:#e77da7;color:#fff;border-color:#e77da7}.toast{display:flex;align-items:center;gap:10px}.toast svg{flex:0 0 auto}.toast svg:last-child{color:#ffd45c}
