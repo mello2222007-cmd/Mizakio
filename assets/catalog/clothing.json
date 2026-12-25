@@ -1,0 +1,127 @@
+{
+  "title": "Mizakio Clothing Library",
+  "categories": [
+    "hoodies",
+    "tops",
+    "bottoms",
+    "dresses",
+    "shoes",
+    "accessories",
+    "hair",
+    "face"
+  ],
+  "items": [
+    [
+      "hoodie-pink-bow",
+      "هودي وردي بفيونكة",
+      "hoodies",
+      120,
+      "/assets/clothes/hoodie-pink-bow.webp"
+    ],
+    [
+      "hoodie-cream-star",
+      "هودي كريمي",
+      "hoodies",
+      110,
+      "/assets/clothes/hoodie-cream-star.webp"
+    ],
+    [
+      "jacket-black-pink",
+      "جاكيت أسود بتفاصيل وردية",
+      "tops",
+      180,
+      "/assets/clothes/jacket-black-pink.webp"
+    ],
+    [
+      "cardigan-rose",
+      "كارديجان وردي",
+      "tops",
+      130,
+      "/assets/clothes/cardigan-rose.webp"
+    ],
+    [
+      "sweater-star",
+      "سويت شيرت نجمة",
+      "tops",
+      140,
+      "/assets/clothes/sweater-star.webp"
+    ],
+    [
+      "tee-pink",
+      "تيشيرت وردي",
+      "tops",
+      70,
+      "/assets/clothes/tee-pink.webp"
+    ],
+    [
+      "cargo-denim",
+      "بنطلون جينز واسع",
+      "bottoms",
+      150,
+      "/assets/clothes/cargo-denim.webp"
+    ],
+    [
+      "skirt-pleated",
+      "جيبة بليسيه",
+      "bottoms",
+      130,
+      "/assets/clothes/skirt-pleated.webp"
+    ],
+    [
+      "jeans-light",
+      "جينز فاتح",
+      "bottoms",
+      140,
+      "/assets/clothes/jeans-light.webp"
+    ],
+    [
+      "dress-blush",
+      "فستان وردي",
+      "dresses",
+      210,
+      "/assets/clothes/dress-blush.webp"
+    ],
+    [
+      "sneakers-pink",
+      "سنيكرز أبيض ووردي",
+      "shoes",
+      100,
+      "/assets/clothes/sneakers-pink.webp"
+    ],
+    [
+      "boots-cream",
+      "بوت كريمي",
+      "shoes",
+      160,
+      "/assets/clothes/boots-cream.webp"
+    ],
+    [
+      "bow-satin",
+      "فيونكة ساتان",
+      "accessories",
+      45,
+      "/assets/clothes/bow-satin.webp"
+    ],
+    [
+      "glasses-rose",
+      "نظارة وردية",
+      "accessories",
+      60,
+      "/assets/clothes/glasses-rose.webp"
+    ],
+    [
+      "hair-long-brown",
+      "شعر بني طويل",
+      "hair",
+      200,
+      "/assets/characters/hair-long-brown.webp"
+    ],
+    [
+      "hair-wavy-black",
+      "شعر أسود مموج",
+      "hair",
+      200,
+      "/assets/characters/hair-wavy-black.webp"
+    ]
+  ]
+}
