@@ -32,3 +32,48 @@ body{overflow:hidden}
   .home-layout{grid-template-columns:minmax(0,1.4fr) minmax(250px,.7fr)}
   .scene-wrap{height:calc(100vh - 260px);min-height:280px}
 }
+
+
+/* Mizakio 3D studio layout — full landscape composition */
+.app-shell{direction:rtl;background:#f8e0e9}
+.app-layout{direction:ltr}
+.main-content{direction:rtl}
+.home-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(330px,1fr) 58px 178px;gap:12px;align-items:stretch}
+.room-card,.right-widgets{display:contents}
+.scene-wrap{grid-column:1/4;grid-row:1;min-height:300px;height:calc(100vh - 390px);max-height:620px;aspect-ratio:16/9;border-radius:24px;box-shadow:0 12px 30px #9d52721a}
+.room-cta{grid-column:1/4;grid-row:2;display:flex;justify-content:center;gap:12px;margin:0}
+.room-cta button{min-height:48px;min-width:220px;font-size:15px}
+.friend-strip{grid-column:1/2;grid-row:3;background:#fff9fceF;border:1px solid var(--line);border-radius:22px;padding:12px 16px;box-shadow:var(--shadow);min-width:0}
+.timer-widget{grid-column:2/3;grid-row:3;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.shop-widget{grid-column:3/4;grid-row:3;min-width:0}
+.quick-profile{display:none}
+.quick-items{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.quick-items button{min-width:0;padding:7px 4px}
+.furniture-swatch{height:48px}
+.timer-display{font-size:clamp(36px,4vw,56px)}
+.drawer-backdrop{justify-content:flex-end}
+.custom-drawer{border-radius:24px 0 0 24px}
+.profile-chip{border:1px solid var(--line);cursor:pointer}
+.settings-form{display:grid;gap:12px;padding-top:18px}
+.settings-form label,.settings-form p{font-weight:800;color:#71334f;margin:0}
+.chat-log{min-height:230px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.chat-form{align-items:center}
+.schedule-item{justify-content:space-between;gap:14px}
+@media(max-width:1100px) and (orientation:landscape){
+ .app-shell{min-width:0;min-height:0}
+ .topbar{min-width:0;height:70px;flex-basis:70px;padding-inline:12px}
+ .app-layout{grid-template-columns:135px minmax(0,1fr);padding:9px;gap:9px}
+ .sidebar{top:80px;height:calc(100vh - 95px);min-height:0}
+ .home-layout{grid-template-rows:minmax(230px,1fr) 48px 145px;gap:8px}
+ .scene-wrap{height:calc(100vh - 285px);min-height:230px}
+ .room-cta button{min-width:170px;min-height:42px}
+ .friend-strip,.timer-widget,.shop-widget{padding:9px}
+ .quick-items{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:900px) and (orientation:portrait){
+ .rotate-hint{display:grid!important;position:fixed;inset:0;z-index:2000;background:linear-gradient(145deg,#fce4ec,#f8ccdc);place-items:center;text-align:center;padding:26px}
+ .rotate-hint section{width:min(340px,90vw);background:#fff9fa;border:1px solid #edbfd1;border-radius:26px;padding:30px 24px;box-shadow:0 16px 40px #9d527733}
+ .rotate-hint strong{font-size:25px;display:block;margin-bottom:12px}
+ .rotate-hint span{font-size:15px;line-height:2}
+ .app-shell{visibility:hidden}
+}
