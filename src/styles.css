@@ -4,3 +4,31 @@
 @media(max-width:1050px){.app-layout{grid-template-columns:155px minmax(0,1fr);gap:12px;padding:14px}.home-layout{grid-template-columns:minmax(0,1.3fr) minmax(255px,.75fr)}.brand-mark{min-width:160px}.stat-pill{min-width:135px}.topbar{gap:12px;padding-inline:16px}}
 @media(max-width:760px){.topbar{height:68px;padding:7px 12px;gap:7px}.brand-mark{min-width:0;gap:6px}.brand-mark b{font-size:20px}.brand-mark small{font-size:9px}.bow-mark{font-size:28px}.top-stats{display:none}.top-actions{margin-right:auto}.round-icon{width:37px;height:37px}.profile-chip{font-size:12px;padding:3px 7px}.avatar-dot{width:29px;height:29px}.app-layout{display:block;padding:12px 10px 84px}.sidebar{display:none}.page-heading{margin-bottom:11px}.page-heading h1{font-size:23px}.page-heading p{font-size:12px}.page-heading .primary-button{font-size:12px;padding:8px 10px;min-height:39px}.home-layout{grid-template-columns:1fr}.scene-wrap{height:390px;min-height:340px}.room-card{padding:9px;border-radius:19px}.right-widgets{display:grid;grid-template-columns:1fr 1fr}.timer-widget{grid-column:span 2}.widget{padding:13px}.room-cta button{font-size:15px;min-height:55px}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;height:68px;z-index:30;background:#fffF;border-top:1px solid var(--line);justify-content:space-around;align-items:center;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -5px 20px #743a5412}.mobile-nav button{border:0;background:none;color:#88516a;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10px;font-weight:800}.mobile-nav button.active{color:#d64e88}.content-card{padding:15px}.split-scenes,.collab-grid,.room-bottom{grid-template-columns:1fr}.mini-scene{height:220px}.room-topline{align-items:flex-start;gap:10px}.room-topline h2{font-size:18px}.person-row{gap:8px}.person-row .secondary-button,.person-row .primary-button{font-size:11px;padding:7px}.search-row{flex-wrap:wrap}.search-row input{width:100%;flex:auto}.search-row button{width:100%}.custom-drawer{width:100%;padding:15px}.choice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.scene-actions{bottom:9px;right:7px;left:7px;gap:5px}.scene-actions button{font-size:11px;padding:7px 9px}.room-label{top:9px;right:9px;font-size:12px}}
 @media(max-width:390px){.scene-wrap{height:330px;min-height:300px}.right-widgets{grid-template-columns:1fr}.timer-widget{grid-column:span 1}.profile-chip span{max-width:64px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-mark small{display:none}.page-heading h1{font-size:20px}}
+
+
+/* Mizakio desktop landscape layout: never collapse into portrait cards */
+html,body,#root{width:100%;height:100%;min-height:100%;margin:0}
+body{overflow:hidden}
+.app-shell{width:100vw;height:100vh;min-width:1024px;min-height:600px;padding:0;overflow:auto;display:flex;flex-direction:column}
+.topbar{flex:0 0 86px;min-width:1024px}
+.app-layout{width:100%;max-width:none;flex:1;min-height:0;grid-template-columns:190px minmax(0,1fr);padding:14px 18px 18px;overflow:auto}
+.sidebar{height:calc(100vh - 114px);min-height:520px}
+.main-content{min-width:0}
+.home-layout{grid-template-columns:minmax(0,1.55fr) minmax(285px,.72fr)}
+.scene-wrap{height:calc(100vh - 300px);min-height:360px;max-height:650px}
+.mobile-nav{display:none!important}
+.drawer-backdrop{justify-content:flex-start}
+.custom-drawer{width:min(460px,42vw);min-width:390px;height:100%;overflow-y:auto}
+.rotate-hint{display:none}
+@media(max-width:760px) and (orientation:portrait){
+  .rotate-hint{position:fixed;inset:0;z-index:1000;background:#fce4ec;color:#4a2c3d;display:grid;place-items:center;text-align:center;padding:30px;font-weight:800}
+  .rotate-hint section{max-width:300px;background:#fff9fa;border:1px solid #edbfd1;border-radius:24px;padding:26px;box-shadow:0 12px 30px #9d52721a}
+  .rotate-hint strong{display:block;font-size:24px;margin-bottom:10px}
+  .rotate-hint span{font-size:15px;line-height:1.8}
+}
+@media(max-width:1050px) and (orientation:landscape){
+  .app-shell{min-width:1024px}
+  .app-layout{grid-template-columns:155px minmax(0,1fr);padding:10px}
+  .home-layout{grid-template-columns:minmax(0,1.4fr) minmax(250px,.7fr)}
+  .scene-wrap{height:calc(100vh - 260px);min-height:280px}
+}
