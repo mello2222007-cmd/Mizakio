@@ -134,3 +134,5 @@ body{min-width:0;overflow:hidden}
 
 .friend-code-card{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 14px;margin:12px 0;background:linear-gradient(110deg,#fff0f6,#f9dbe8);border:1px dashed #dc9ab7;border-radius:16px;color:#783653;font-weight:800}.room-empty{min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px}.room-empty h2{margin:0}.room-empty p{color:var(--muted);max-width:480px}.room-empty .room-cta{display:flex;flex-wrap:wrap;justify-content:center}
 .theme-dark .friend-code-card{background:#403448;color:#f8dce8;border-color:#795a75}
+
+.catalog-preview-3d{width:100%;height:160px;overflow:hidden;border-radius:14px;border:1px solid #efcfdd;background:radial-gradient(circle at 50% 35%,#fff 0,#fff2f7 55%,#f4d9e5 100%)}.catalog-preview-3d canvas{display:block;width:100%;height:100%}.catalog-item{padding:12px;min-height:270px;align-items:stretch}.catalog-item>b,.catalog-item>small{text-align:center}.catalog-item>.primary-button,.catalog-item>.count{align-self:center;margin-top:auto}
