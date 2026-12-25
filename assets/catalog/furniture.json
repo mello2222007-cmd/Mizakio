@@ -1,0 +1,112 @@
+{
+  "title": "Mizakio Furniture Library",
+  "categories": [
+    "desks",
+    "chairs",
+    "beds",
+    "storage",
+    "lighting",
+    "plants",
+    "decor"
+  ],
+  "items": [
+    [
+      "desk-rosewood",
+      "مكتب خشبي وردي",
+      "desks",
+      500,
+      "/assets/furniture/desk-rosewood.webp"
+    ],
+    [
+      "desk-white",
+      "مكتب أبيض",
+      "desks",
+      480,
+      "/assets/furniture/desk-white.webp"
+    ],
+    [
+      "chair-bow",
+      "كرسي وردي بفيونكة",
+      "chairs",
+      650,
+      "/assets/furniture/chair-bow.webp"
+    ],
+    [
+      "chair-ergonomic",
+      "كرسي مذاكرة مريح",
+      "chairs",
+      700,
+      "/assets/furniture/chair-ergonomic.webp"
+    ],
+    [
+      "bed-check",
+      "سرير كاروهات وردي",
+      "beds",
+      900,
+      "/assets/furniture/bed-check.webp"
+    ],
+    [
+      "bed-canopy",
+      "سرير ستارة",
+      "beds",
+      1100,
+      "/assets/furniture/bed-canopy.webp"
+    ],
+    [
+      "shelf-books",
+      "مكتبة كتب",
+      "storage",
+      420,
+      "/assets/furniture/shelf-books.webp"
+    ],
+    [
+      "drawer-pink",
+      "وحدة أدراج",
+      "storage",
+      350,
+      "/assets/furniture/drawer-pink.webp"
+    ],
+    [
+      "lamp-cream",
+      "مصباح مكتبي",
+      "lighting",
+      180,
+      "/assets/furniture/lamp-cream.webp"
+    ],
+    [
+      "lamp-petal",
+      "مصباح بتصميم وردة",
+      "lighting",
+      240,
+      "/assets/furniture/lamp-petal.webp"
+    ],
+    [
+      "plant-monstera",
+      "نبات مونستيرا",
+      "plants",
+      160,
+      "/assets/furniture/plant-monstera.webp"
+    ],
+    [
+      "rug-bow",
+      "سجادة وردية",
+      "decor",
+      230,
+      "/assets/furniture/rug-bow.webp"
+    ],
+    [
+      "pillow-bow",
+      "وسادة فيونكة",
+      "decor",
+      90,
+      "/assets/furniture/pillow-bow.webp"
+    ],
+    [
+      "cat-plush",
+      "دمية قطة قماش",
+      "decor",
+      140,
+      "/assets/furniture/cat-plush.webp"
+    ]
+  ]
+}
